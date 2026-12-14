@@ -20,6 +20,7 @@ import tailwindcss from '@tailwindcss/vite';
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: '/rs-react-2026/',
   test: {
     globals: true,
     environment: 'jsdom',
